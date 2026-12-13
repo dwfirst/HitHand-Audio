@@ -61,6 +61,7 @@ A psychoacoustic mix & mastering analyzer that replaces distracting FFT graphs w
 ### Build Commands
 ```powershell
 git clone https://github.com
+
 cd HitHand-Audio\Hithand1 # (or Hithand2 / Hithand3)
 cmake -B build -G "Visual Studio 17 2022" -A x64
 cmake --build build --config Release
@@ -97,3 +98,4 @@ Copyright © 2026 **Dwane Kimbrough** (`dwfirst`).
 
 * **Source Code:** Released under the [MIT License](./LICENSE). Free for personal and commercial music production.
 * **Brand & Trademarks:** The brand name **HitHand Audio™** and product names (**Hithand1**, **Hithand2**, **Hithand3**) belong to the author. Please use a distinct project name if distributing modified forks.
+

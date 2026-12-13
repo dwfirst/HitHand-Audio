@@ -37,7 +37,7 @@ Console Shortcuts & Workflow
 
 Installation (Windows x64)
 
-No installer or external runtime libraries are required.
+Run **`Hithand1_Setup.exe`** for one-click installation, or install the portable `.vst3` bundle manually:
 1. Download the Hithand1.vst3 bundle folder (or extract it from the release .zip archive).
 2. Copy the entire Hithand1.vst3 folder into your system VST3 directory:text
 C:\Program Files\Common Files\VST3\
@@ -69,3 +69,4 @@ License & Credits
 • Design & Concept: Dwane Kimbrough (HITHAND AUDIO)
 • License: Released under the [MIT License](../LICENSE). Free for personal and commercial music production.
 • VST is a trademark of Steinberg Media Technologies GmbH.
+
