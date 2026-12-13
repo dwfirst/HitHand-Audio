@@ -60,7 +60,7 @@ A psychoacoustic mix & mastering analyzer that replaces distracting FFT graphs w
 
 ### Build Commands
 ```powershell
-git clone https://github.com
+git clone https://github.com/dwfirst/HitHand-Audio.git
 
 cd HitHand-Audio\Hithand1 # (or Hithand2 / Hithand3)
 cmake -B build -G "Visual Studio 17 2022" -A x64
@@ -82,6 +82,20 @@ HitHand-Audio/
 └── README.md          # Suite overview & documentation
 ```
 
+
+---
+
+## Support the Project
+
+**HitHand Audio™** plugins are 100% free and open-source. If they help your mixes and workflow, you can support independent development:
+
+* **Bitcoin (BTC — Native Bitcoin Network ONLY):**  
+  `bc1qqy8h89ptfxsvnaxtzgjlj0rhdq8x4rph20m9he`
+* **Ethereum (ETH — Ethereum Mainnet ONLY):**  
+  `0x8cBbafc63B9462164229174467aC7735eA5FE870`
+
+> ⚠️ **Network Notice:** Please send funds **only via their native networks** (Bitcoin Mainnet for BTC, Ethereum Mainnet for ETH). Transfers via other networks (BEP-20, TRC-20, etc.) are not supported and will be lost.
+
 ---
 
 ## Acknowledgments
@@ -98,4 +112,5 @@ Copyright © 2026 **Dwane Kimbrough** (`dwfirst`).
 
 * **Source Code:** Released under the [MIT License](./LICENSE). Free for personal and commercial music production.
 * **Brand & Trademarks:** The brand name **HitHand Audio™** and product names (**Hithand1**, **Hithand2**, **Hithand3**) belong to the author. Please use a distinct project name if distributing modified forks.
+
 

@@ -57,7 +57,7 @@ Requirements
 Build Commands
 
 powershell
-git clone https://github.com
+git clone https://github.com/dwfirst/HitHand-Audio.git
 cd Hithand1
 cmake -B build -G "Visual Studio 17 2022" -A x64
 cmake --build build --config Release
@@ -69,4 +69,5 @@ License & Credits
 • Design & Concept: Dwane Kimbrough (HITHAND AUDIO)
 • License: Released under the [MIT License](../LICENSE). Free for personal and commercial music production.
 • VST is a trademark of Steinberg Media Technologies GmbH.
+
 
