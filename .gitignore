@@ -1,0 +1,10 @@
+﻿build/
+Builds/
+out/
+.vs/
+*.log
+*.exe
+*.zip
+*.vst3/
+плагин1.txt
+MANUAL_RU.md

@@ -1,0 +1,99 @@
+﻿# HitHand Audio™
+
+**Zero-latency, pure C++17 boutique VST3 audio plugins engineered for modern mixing, vocal production, and mastering translation.**
+
+**Author:** Dwane Kimbrough (`dwfirst`)  
+**Status:** Active Release (`v1.0`) · Windows x64 (VST3)
+
+---
+
+## Philosophy
+
+Most modern audio plugins are bloated with heavy frameworks, background telemetry, cloud DRM, and high CPU overhead. **HitHand Audio** is built from the ground up in **pure C++17** with **zero third-party runtime dependencies**—delivering instant load times, alias-free DSP, tactile analog ergonomics, and complete system autonomy.
+
+* **Zero Latency:** Real-time tracking and mixing without lookahead delay.
+* **No Bloat / No DRM:** Portable `.vst3` bundles and lightweight one-click installers—no iLok, no background services.
+* **Console Ergonomics:** Machined-aluminum rotary controls, color-coded LED rings, `Shift + Drag` micro-tuning, mouse-wheel support, and double-click reset across the entire suite.
+
+---
+
+## Plugin Suite
+
+| Plugin | Category | Core Architecture | Status |
+| :--- | :--- | :--- | :--- |
+| **[Hithand1](./Hithand1)** | Console Channel Strip | 4-Band Pre-EQ ➔ Optical Tube Compressor ➔ 8-Band Post-EQ ➔ 4x Oversampled Class-A Tube Saturator | `[v1.0]` |
+| **[Hithand2](./Hithand2)** | Vocal Space & Reverb | 580 Hz HPF ➔ Sand Shimmer Exciter ➔ 4-Stage All-Pass ➔ 8-Ch Hadamard FDN + Smart Auto-Ducking | `[v1.0]` |
+| **[Hithand3](./Hithand3)** | Master & Translation Analyzer | 10-Ring Psychoacoustic LED Matrix, Stereo/Mono Safety, Groove Entrainment & Reference Fingerprint Capture | `[v1.0]` |
+
+---
+
+## Quick Overview
+
+### 1. [Hithand1](./Hithand1) — Analog-Modeled Console Channel Strip
+A focused vocal and mix channel strip with a complementary split-EQ grid (`45 Hz–5.5 kHz` surgical Pre-EQ + `30 Hz–14.5 kHz` musical Post-EQ), program-dependent optical leveling, 4x polyphase oversampled asymmetric tube saturation, and an ITU-R BS.1770 K-weighted LUFS meter.
+
+### 2. [Hithand2](./Hithand2) — Glossy R&B Vocal Space & Reverb
+A stereo vocal reverberator featuring three curated spaces (**Silk Plate**, **Velvet Hall**, **Sand Cloud**), built-in low-end mud filtering (`580 Hz`), high-frequency air excitation, and automatic dry-vocal ducking that keeps lead vocals upfront.
+
+### 3. [Hithand3](./Hithand3) — Etalonomizer (Master & Translation Analyzer)
+A psychoacoustic mix & mastering analyzer that replaces distracting FFT graphs with a 10-ring directional LED matrix—evaluating playback translation across smartphones, Bluetooth speakers, clubs, and studio monitors, complete with a 2.5-second live reference capture engine.
+
+---
+
+## Installation (Windows x64)
+
+1. Download the one-click installers (`Hithand1_Setup.exe`, `Hithand2_Setup.exe`, `Hithand3_Setup.exe`) or portable `.zip` archives from the **[Releases](https://github.com)** page.
+2. Run the setup executable, or manually extract the `.vst3` bundles into:
+   ```text
+   C:\Program Files\Common Files\VST3\
+   ```
+3. Rescan plugins in your DAW (**Reaper, FL Studio, Ableton Live, Cubase, Studio One, Bitwig**).
+
+---
+
+## Building from Source (Windows x64)
+
+### Requirements
+* Windows 10/11 (x64)
+* Visual Studio 2022 (*Desktop development with C++* workload)
+* CMake 3.15+
+
+### Build Commands
+```powershell
+git clone https://github.com
+cd HitHand-Audio\Hithand1 # (or Hithand2 / Hithand3)
+cmake -B build -G "Visual Studio 17 2022" -A x64
+cmake --build build --config Release
+```
+The compiled `.vst3` bundle will be generated inside `build\Release\`.
+
+---
+
+## Repository Structure
+
+```text
+HitHand-Audio/
+├── Hithand1/          # Console Channel Strip (src/, CMakeLists.txt, README.md)
+├── Hithand2/          # R&B Vocal Space & Reverb (src/, CMakeLists.txt, README.md)
+├── Hithand3/          # Etalonomizer Translation Analyzer (src/, CMakeLists.txt, build.bat, README.md)
+├── .gitignore         # Build artifacts & local scratch exclusions
+├── LICENSE            # MIT License
+└── README.md          # Suite overview & documentation
+```
+
+---
+
+## Acknowledgments
+
+* **Concept, DSP Architecture, Sonic Tuning & Validation:** Dwane Kimbrough (`dwfirst`).
+* **AI Coding Collaboration:** Developed with iterative code generation and refactoring assistance from AI tools. Every DSP algorithm, UI component, and audio threshold was reviewed, compiled, and aurally validated in real DAW sessions by the author.
+* *VST is a trademark of Steinberg Media Technologies GmbH.*
+
+---
+
+## License & Brand
+
+Copyright © 2026 **Dwane Kimbrough** (`dwfirst`).
+
+* **Source Code:** Released under the [MIT License](./LICENSE). Free for personal and commercial music production.
+* **Brand & Trademarks:** The brand name **HitHand Audio™** and product names (**Hithand1**, **Hithand2**, **Hithand3**) belong to the author. Please use a distinct project name if distributing modified forks.

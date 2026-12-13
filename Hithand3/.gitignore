@@ -1,0 +1,11 @@
+﻿build/
+*.user
+*.suo
+.vs/
+*.exe
+*.zip
+
+build.log
+
+MANUAL_RU.md
+setup_build.log
