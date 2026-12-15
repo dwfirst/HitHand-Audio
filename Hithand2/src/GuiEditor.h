@@ -4,14 +4,6 @@
 namespace HithandReverbGui {
 using ConsoleView = HithandMacGui::ConsoleView<HithandReverb::Engine>;
 }
-#endif
-#else
-#if defined(__APPLE__)
-#include "MacGuiEditor.h"
-namespace HithandReverbGui {
-using ConsoleView = HithandMacGui::ConsoleView<HithandReverb::Engine>;
-}
-#endif
 #else
 #ifndef NOMINMAX
 #define NOMINMAX
@@ -505,4 +497,5 @@ private:
 
 }
 #endif
+
 

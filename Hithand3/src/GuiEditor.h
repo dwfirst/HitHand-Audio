@@ -4,14 +4,6 @@
 namespace HithandEtalonGui {
 using ConsoleView = HithandMacGui::ConsoleView<HithandEtalon::Engine>;
 }
-#endif
-#else
-#if defined(__APPLE__)
-#include "MacGuiEditor.h"
-namespace HithandEtalonGui {
-using ConsoleView = HithandMacGui::ConsoleView<HithandEtalon::Engine>;
-}
-#endif
 #else
 #ifndef NOMINMAX
 #define NOMINMAX
@@ -421,4 +413,5 @@ private:
 };
 }
 #endif
+
 

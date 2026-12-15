@@ -29,8 +29,6 @@ struct KnobDef {
     Gdiplus::ARGB ledColor;
     Gdiplus::RectF bounds;
 };
-#endif
-#endif
 
 class ConsoleView : public Vst3::IPlugView {
 public:
@@ -560,5 +558,6 @@ private:
 };
 
 }
+
 
 
