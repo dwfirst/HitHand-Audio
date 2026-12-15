@@ -1,4 +1,10 @@
 ﻿#pragma once
+#if defined(__APPLE__)
+#include "MacGuiEditor.h"
+namespace HithandGui {
+using ConsoleView = HithandMacGui::ConsoleView<HithandDsp::Engine>;
+}
+#else
 #ifndef NOMINMAX
 #define NOMINMAX
 #endif
@@ -23,6 +29,8 @@ struct KnobDef {
     Gdiplus::ARGB ledColor;
     Gdiplus::RectF bounds;
 };
+#endif
+#endif
 
 class ConsoleView : public Vst3::IPlugView {
 public:

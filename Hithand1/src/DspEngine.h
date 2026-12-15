@@ -116,6 +116,8 @@ struct Biquad {
 
 class Engine {
 public:
+    static constexpr int kNumParams = HithandDsp::kNumParams;
+
     Engine() {
         for (int i = 0; i < kNumParams; ++i) {
             params[i].store(defaultNorm(i));

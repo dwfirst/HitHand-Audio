@@ -1,4 +1,18 @@
 ﻿#pragma once
+#if defined(__APPLE__)
+#include "MacGuiEditor.h"
+namespace HithandEtalonGui {
+using ConsoleView = HithandMacGui::ConsoleView<HithandEtalon::Engine>;
+}
+#endif
+#else
+#if defined(__APPLE__)
+#include "MacGuiEditor.h"
+namespace HithandEtalonGui {
+using ConsoleView = HithandMacGui::ConsoleView<HithandEtalon::Engine>;
+}
+#endif
+#else
 #ifndef NOMINMAX
 #define NOMINMAX
 #endif
@@ -276,6 +290,7 @@ private:
             L"SPACE, DYNAMICS & TRANCE ENTRAINMENT",
             L"ETALON TARGET & MASTER SUMMATION"
         };
+        #endif
         const float margin = 12.0f, gap = 8.0f;
         float modW = kWidth - margin * 2.0f;
         float modH = (kHeight - margin * 2.0f - gap * 2.0f) / 3.0f;

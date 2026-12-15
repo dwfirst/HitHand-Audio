@@ -1,4 +1,18 @@
 ﻿#pragma once
+#if defined(__APPLE__)
+#include "MacGuiEditor.h"
+namespace HithandReverbGui {
+using ConsoleView = HithandMacGui::ConsoleView<HithandReverb::Engine>;
+}
+#endif
+#else
+#if defined(__APPLE__)
+#include "MacGuiEditor.h"
+namespace HithandReverbGui {
+using ConsoleView = HithandMacGui::ConsoleView<HithandReverb::Engine>;
+}
+#endif
+#else
 #ifndef NOMINMAX
 #define NOMINMAX
 #endif
@@ -264,6 +278,7 @@ private:
             Gdiplus::Color(255, 124, 200, 255),
             Gdiplus::Color(255, 155, 232, 255)
         };
+        #endif
 
         const float startAng = -2.3561945f;
         const float endAng   =  2.3561945f;
