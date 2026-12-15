@@ -74,6 +74,8 @@ struct OnePole {
 
 class Engine {
 public:
+    static constexpr int kNumParams = HithandReverb::kNumParams;
+
     Engine() {
         for (int i = 0; i < kNumParams; ++i)
             params[i].store(defaultNorm(i));

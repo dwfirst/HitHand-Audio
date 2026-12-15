@@ -3,7 +3,7 @@
 **Zero-latency, pure C++17 boutique VST3 audio plugins engineered for modern mixing, vocal production, and mastering translation.**
 
 **Author:** Dwane Kimbrough (`dwfirst`)  
-**Status:** Active Release (`v1.0`) · Windows x64 (VST3)
+**Status:** Active Release (`v1.0`) · Windows x64 / macOS Universal (VST3)
 
 ---
 
@@ -48,6 +48,18 @@ A psychoacoustic mix & mastering analyzer that replaces distracting FFT graphs w
    C:\Program Files\Common Files\VST3\
    ```
 3. Rescan plugins in your DAW (**Reaper, FL Studio, Ableton Live, Cubase, Studio One, Bitwig**).
+
+---
+
+## Installation (macOS Universal)
+
+Download `Hithand1_macOS.pkg`, `Hithand2_macOS.pkg`, or `Hithand3_macOS.pkg` from Releases. Each installer places the corresponding `.vst3` bundle in:
+
+```text
+/Library/Audio/Plug-Ins/VST3/
+```
+
+After installation, rescan plugins in your DAW. The packages contain universal binaries for both Apple Silicon and Intel Macs.
 
 ---
 

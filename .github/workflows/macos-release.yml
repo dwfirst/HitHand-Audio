@@ -1,0 +1,51 @@
+name: Build macOS installers
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: "Existing or new release tag"
+        required: true
+        default: "v1.0.0"
+
+permissions:
+  contents: write
+
+jobs:
+  macos-universal:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install CMake
+        run: |
+          brew install cmake
+
+      - name: Build universal VST3 packages
+        run: |
+          chmod +x scripts/build-macos.sh
+          scripts/build-macos.sh
+
+      - name: Upload release assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="${{ github.event.inputs.release_tag || github.ref_name }}"
+          if gh release view "$tag" --repo "${GITHUB_REPOSITORY}" >/dev/null 2>&1; then
+            gh release upload "$tag" \
+              dist/macos/Hithand1_macOS.pkg \
+              dist/macos/Hithand2_macOS.pkg \
+              dist/macos/Hithand3_macOS.pkg \
+              --repo "${GITHUB_REPOSITORY}" --clobber
+          else
+            gh release create "$tag" \
+              dist/macos/Hithand1_macOS.pkg \
+              dist/macos/Hithand2_macOS.pkg \
+              dist/macos/Hithand3_macOS.pkg \
+              --repo "${GITHUB_REPOSITORY}" \
+              --title "HitHand Audio Suite ${tag} (macOS Universal)" \
+              --notes "macOS universal (Apple Silicon and Intel) VST3 installers for Hithand1, Hithand2, and Hithand3."
+          fi

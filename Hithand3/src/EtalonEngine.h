@@ -89,6 +89,8 @@ struct Biquad {
 };
 class Engine {
 public:
+    static constexpr int kNumParams = HithandEtalon::kNumParams;
+
     Engine() { prepare(44100.0); }
 
     void prepare(double sampleRate) {
