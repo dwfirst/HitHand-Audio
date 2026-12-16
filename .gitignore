@@ -8,3 +8,6 @@ out/
 *.vst3/
 плагин1.txt
 MANUAL_RU.md
+
+*.pkg
+dist/
