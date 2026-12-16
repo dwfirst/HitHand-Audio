@@ -1,4 +1,4 @@
-﻿#pragma once
+#pragma once
 #if defined(__APPLE__)
 #include "MacGuiEditor.h"
 namespace HithandReverbGui {
@@ -270,7 +270,6 @@ private:
             Gdiplus::Color(255, 124, 200, 255),
             Gdiplus::Color(255, 155, 232, 255)
         };
-        #endif
 
         const float startAng = -2.3561945f;
         const float endAng   =  2.3561945f;

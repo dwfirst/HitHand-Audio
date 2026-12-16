@@ -1,4 +1,4 @@
-﻿#pragma once
+#pragma once
 #if defined(__APPLE__)
 #include "MacGuiEditor.h"
 namespace HithandEtalonGui {
@@ -142,10 +142,10 @@ private:
 
     static Gdiplus::Color getZoneColor(int sev) {
         switch (sev) {
-            case 0:  return Gdiplus::Color(255, 130, 218, 255); // ледно-голубой (идеал)
-            case 1:  return Gdiplus::Color(255, 95,  228, 148); // еленый (легкое отклонение)
-            case 2:  return Gdiplus::Color(255, 255, 200, 82);  // елтый (заметный перекос)
-            default: return Gdiplus::Color(255, 255, 82,  82);  // расный (грязь / перегруз)
+            case 0:  return Gdiplus::Color(255, 130, 218, 255); // ?????-??????? (?????)
+            case 1:  return Gdiplus::Color(255, 95,  228, 148); // ?????? (?????? ??????????)
+            case 2:  return Gdiplus::Color(255, 255, 200, 82);  // ????? (???????? ???????)
+            default: return Gdiplus::Color(255, 255, 82,  82);  // ?????? (????? / ????????)
         }
     }
 
@@ -182,11 +182,11 @@ private:
                     lit = true;
                     ledCol = cyan;
                 } else if (st.dir < 0) {
-                    // едобор: горит только левая часть дуги цветом отклонения
+                    // ??????: ????? ?????? ????? ????? ???? ?????? ??????????
                     lit = (norm <= st.fill + 0.01f);
                     ledCol = sevCol;
                 } else {
-                    // еребор: основная дуга голубая, правый хвост горит желтым/красным перегрузом
+                    // ??????: ???????? ???? ???????, ?????? ????? ????? ??????/??????? ??????????
                     lit = true;
                     ledCol = (norm >= (1.0f - st.fill)) ? sevCol : cyan;
                 }
@@ -278,11 +278,10 @@ private:
         cFmt.SetLineAlignment(Gdiplus::StringAlignmentCenter);
 
         const wchar_t* modTitles[3] = {
-            L"HITHAND3 — ETALONOMIZER  |  TONAL & TRANSLATION",
+            L"HITHAND3 � ETALONOMIZER  |  TONAL & TRANSLATION",
             L"SPACE, DYNAMICS & TRANCE ENTRAINMENT",
             L"ETALON TARGET & MASTER SUMMATION"
         };
-        #endif
         const float margin = 12.0f, gap = 8.0f;
         float modW = kWidth - margin * 2.0f;
         float modH = (kHeight - margin * 2.0f - gap * 2.0f) / 3.0f;
