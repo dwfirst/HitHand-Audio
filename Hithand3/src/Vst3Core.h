@@ -1,4 +1,6 @@
-﻿#pragma once
+#ifndef HITHAND_VST3_CORE_H
+#define HITHAND_VST3_CORE_H
+#pragma once
 #pragma pack(push, 8)
 #include <cstdint>
 #include <cstring>
@@ -260,3 +262,5 @@ struct IEditController : public IPluginBase {
 }
 
 #pragma pack(pop)
+
+#endif
