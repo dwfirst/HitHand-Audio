@@ -7,6 +7,8 @@
 
 [![Download Latest Release](https://img.shields.io/github/v/release/dwfirst/HitHand-Audio?style=for-the-badge&label=Download%20Latest&color=brightgreen)](https://github.com/dwfirst/HitHand-Audio/releases/latest) [![Total Downloads](https://img.shields.io/github/downloads/dwfirst/HitHand-Audio/total?style=for-the-badge&color=blue)](https://github.com/dwfirst/HitHand-Audio/releases/latest)
 
+[![Plugins](https://img.shields.io/badge/Plugins-Suite-2ea44f?style=flat-square)](#plugin-suite) [![Windows](https://img.shields.io/badge/Install-Windows_x64-0078D6?style=flat-square&logo=windows&logoColor=white)](#installation-windows-x64) [![macOS](https://img.shields.io/badge/Install-macOS_Universal-000000?style=flat-square&logo=apple&logoColor=white)](#installation-macos-universal) [![Build](https://img.shields.io/badge/Build-From_Source-555555?style=flat-square&logo=cmake&logoColor=white)](#building-from-source-windows-x64) [![Donate](https://img.shields.io/badge/Support-Crypto-F7931A?style=flat-square&logo=bitcoin&logoColor=white)](#support-the-project)
+
 ---
 
 ## Philosophy
@@ -23,9 +25,9 @@ Most modern audio plugins are bloated with heavy frameworks, background telemetr
 
 | Plugin | Category | Core Architecture | Status |
 | :--- | :--- | :--- | :--- |
-| **[Hithand1](./Hithand1)** | Console Channel Strip | 4-Band Pre-EQ ➔ Optical Tube Compressor ➔ 8-Band Post-EQ ➔ 4x Oversampled Class-A Tube Saturator | [v1.0](https://github.com/dwfirst/HitHand-Audio/releases/tag/v1.0.0) |
-| **[Hithand2](./Hithand2)** | Vocal Space & Reverb | 580 Hz HPF ➔ Sand Shimmer Exciter ➔ 4-Stage All-Pass ➔ 8-Ch Hadamard FDN + Smart Auto-Ducking | [v1.0](https://github.com/dwfirst/HitHand-Audio/releases/tag/v1.0.0) |
-| **[Hithand3](./Hithand3)** | Master & Translation Analyzer | 10-Ring Psychoacoustic LED Matrix, Stereo/Mono Safety, Groove Entrainment & Reference Fingerprint Capture | [v1.0](https://github.com/dwfirst/HitHand-Audio/releases/tag/v1.0.0) |
+| **[Hithand1](./Hithand1)** | Console Channel Strip | 4-Band Pre-EQ ➔ Optical Tube Compressor ➔ 8-Band Post-EQ ➔ 4x Oversampled Class-A Tube Saturator | [![v1.0](https://img.shields.io/badge/Release-v1.0-brightgreen?style=flat-square)](https://github.comdwfirst/HitHand-Audio/releases/tag/v1.0.0) |
+| **[Hithand2](./Hithand2)** | Vocal Space & Reverb | 580 Hz HPF ➔ Sand Shimmer Exciter ➔ 4-Stage All-Pass ➔ 8-Ch Hadamard FDN + Smart Auto-Ducking | [![v1.0](https://img.shields.io/badge/Release-v1.0-brightgreen?style=flat-square)](https://github.comdwfirst/HitHand-Audio/releases/tag/v1.0.0) |
+| **[Hithand3](./Hithand3)** | Master & Translation Analyzer | 10-Ring Psychoacoustic LED Matrix, Stereo/Mono Safety, Groove Entrainment & Reference Fingerprint Capture | [![v1.0](https://img.shields.io/badge/Release-v1.0-brightgreen?style=flat-square)](https://github.comdwfirst/HitHand-Audio/releases/tag/v1.0.0) |
 
 ---
 
