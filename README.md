@@ -5,6 +5,8 @@
 **Author:** Dwane Kimbrough (`dwfirst`)  
 **Status:** Active Release (`v1.0`) · Windows x64 / macOS Universal (VST3)
 
+[![Download Latest Release](https://img.shields.io/github/v/release/dwfirst/HitHand-Audio?style=for-the-badge&label=Download%20Latest&color=brightgreen)](https://github.com/dwfirst/HitHand-Audio/releases/latest) [![Total Downloads](https://img.shields.io/github/downloads/dwfirst/HitHand-Audio/total?style=for-the-badge&color=blue)](https://github.com/dwfirst/HitHand-Audio/releases/latest)
+
 ---
 
 ## Philosophy
@@ -21,9 +23,9 @@ Most modern audio plugins are bloated with heavy frameworks, background telemetr
 
 | Plugin | Category | Core Architecture | Status |
 | :--- | :--- | :--- | :--- |
-| **[Hithand1](./Hithand1)** | Console Channel Strip | 4-Band Pre-EQ ➔ Optical Tube Compressor ➔ 8-Band Post-EQ ➔ 4x Oversampled Class-A Tube Saturator | `[v1.0]` |
-| **[Hithand2](./Hithand2)** | Vocal Space & Reverb | 580 Hz HPF ➔ Sand Shimmer Exciter ➔ 4-Stage All-Pass ➔ 8-Ch Hadamard FDN + Smart Auto-Ducking | `[v1.0]` |
-| **[Hithand3](./Hithand3)** | Master & Translation Analyzer | 10-Ring Psychoacoustic LED Matrix, Stereo/Mono Safety, Groove Entrainment & Reference Fingerprint Capture | `[v1.0]` |
+| **[Hithand1](./Hithand1)** | Console Channel Strip | 4-Band Pre-EQ ➔ Optical Tube Compressor ➔ 8-Band Post-EQ ➔ 4x Oversampled Class-A Tube Saturator | [v1.0](https://github.com/dwfirst/HitHand-Audio/releases/tag/v1.0.0) |
+| **[Hithand2](./Hithand2)** | Vocal Space & Reverb | 580 Hz HPF ➔ Sand Shimmer Exciter ➔ 4-Stage All-Pass ➔ 8-Ch Hadamard FDN + Smart Auto-Ducking | [v1.0](https://github.com/dwfirst/HitHand-Audio/releases/tag/v1.0.0) |
+| **[Hithand3](./Hithand3)** | Master & Translation Analyzer | 10-Ring Psychoacoustic LED Matrix, Stereo/Mono Safety, Groove Entrainment & Reference Fingerprint Capture | [v1.0](https://github.com/dwfirst/HitHand-Audio/releases/tag/v1.0.0) |
 
 ---
 
@@ -53,7 +55,7 @@ A psychoacoustic mix & mastering analyzer that replaces distracting FFT graphs w
 
 ## Installation (macOS Universal)
 
-Download `Hithand1_macOS.pkg`, `Hithand2_macOS.pkg`, or `Hithand3_macOS.pkg` from Releases. Each installer places the corresponding `.vst3` bundle in:
+Download `Hithand1_macOS.pkg`, `Hithand2_macOS.pkg`, or `Hithand3_macOS.pkg` from [**Releases**](https://github.com/dwfirst/HitHand-Audio/releases/latest). Each installer places the corresponding `.vst3` bundle in:
 
 ```text
 /Library/Audio/Plug-Ins/VST3/
